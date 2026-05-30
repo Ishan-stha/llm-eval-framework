@@ -1,0 +1,5 @@
+ openai
+pytest
+streamlit
+pandas
+python-dotenv
