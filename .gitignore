@@ -1,4 +1,4 @@
- .env
+.env
 llm-eval-framework/
 __pycache__/
 .pytest_cache/
